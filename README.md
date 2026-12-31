@@ -14,4 +14,7 @@
 
 
 #### the baseline LH2-codebase_profiler repo link is also used
+https://github.com/lh2-tech/codebase-profiler
+
+
 ## [View the LH2 in Google Sheets](https://docs.google.com/spreadsheets/d/1W4eYoXD-U2IWaoQ0z8JPHMk1peYagaiRLWqNyjGJJTQ/edit?usp=sharing)
