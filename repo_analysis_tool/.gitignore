@@ -1,0 +1,5 @@
+venv
+outputs
+.env
+cloned_repos
+*.pyc
